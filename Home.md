@@ -12,6 +12,6 @@
 `coming soon`
 
 ## Other Resources
-[Click here for Grid Maker information](https://github.com/bradmartin333/GridMaker)
+[Grid Maker](https://github.com/bradmartin333/GridMaker)
 
-[Click here for XferSuite parsing information](https://github.com/bradmartin333/XferSuite/wiki/SEYR-Parser)
+[XferSuite Parsing](https://github.com/bradmartin333/XferSuite/wiki/SEYR-Parser)
