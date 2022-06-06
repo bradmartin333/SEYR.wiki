@@ -6,10 +6,12 @@
 * **Images directory** - A place for the host program to save images if requested
 
 ## Composing a Project
+`coming soon`
 
 ## Stamp Inspection
+`coming soon`
 
 ## Other Resources
 [Click here for Grid Maker information](https://github.com/bradmartin333/GridMaker)
 
-[Click here for XferSuite parsing information `tbd`](https://github.com/bradmartin333/GridMaker)
+[Click here for XferSuite parsing information `coming soon`](https://github.com/bradmartin333/GridMaker)
