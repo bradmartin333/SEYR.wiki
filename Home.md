@@ -14,4 +14,4 @@
 ## Other Resources
 [Click here for Grid Maker information](https://github.com/bradmartin333/GridMaker)
 
-[Click here for XferSuite parsing information `coming soon`](https://github.com/bradmartin333/GridMaker)
+[Click here for XferSuite parsing information](https://github.com/bradmartin333/XferSuite/wiki/SEYR-Parser)
