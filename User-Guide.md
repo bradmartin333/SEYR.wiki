@@ -7,8 +7,11 @@
 
 ## Viewer
 All images processed by SEYR are displayed in the Viewer.
+
 Each time the project is validated, the Viewer locks into the top corner of the screen.
+
 Some debug messages are reported to the banner at the bottom of the Viewer.
+
 There are 3 possible states for the viewer:
 
 ## Composing a Project
