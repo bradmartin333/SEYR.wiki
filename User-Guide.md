@@ -14,6 +14,8 @@ Some debug messages are reported to the banner at the bottom of the Viewer.
 
 There are 3 possible states for the viewer:
 
+[[https://github.com/bradmartin333/SEYR/blob/main/Docs/SEYRstates.png]]
+
 ## Composing a Project
 `coming soon`
 
