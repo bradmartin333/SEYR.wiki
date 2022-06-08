@@ -2,7 +2,7 @@
 * **project.seyr** - An XML file responsible for feature and pattern following parameter storage
 * **SEYRreport.txt** - Streaming output for SEYR data
 * **SEYRdebug.txt** - Streaming output for debug data to help improve SEYR or better understand the report
-* **#.seyrup** - A compressed package composing of the above files whose name increments as files are created. These files are used for parsing by XferSuite.
+* **#.seyrup** - A compressed package composing of the above files whose name increments as files are created. These files are used for parsing by XferSuite. In a pinch, it can be uncompressed using [7-Zip](https://www.7-zip.org/) or by changing the file extension to .zip and using the default extraction method.
 * **Images directory** - A place for the host program to save images if requested
 
 ## Composing a Project
