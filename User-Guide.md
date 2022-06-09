@@ -20,9 +20,17 @@ There are 3 possible states for the viewer:
 
 [[https://github.com/bradmartin333/SEYR/blob/main/Docs/Composer/A.PNG]]
 
+[[https://github.com/bradmartin333/SEYR/blob/main/Docs/Composer/B.PNG]]
+
+[[https://github.com/bradmartin333/SEYR/blob/main/Docs/Composer/C.PNG]]
 
 ## Stamp Inspection
-`coming soon`
+
+[[https://github.com/bradmartin333/SEYR/blob/main/Docs/Stamp/A.PNG]]
+
+[[https://github.com/bradmartin333/SEYR/blob/main/Docs/Stamp/B.PNG]]
+
+[[https://github.com/bradmartin333/SEYR/blob/main/Docs/Stamp/C.PNG]]
 
 ## Other Resources
 [Grid Maker](https://github.com/bradmartin333/GridMaker)
