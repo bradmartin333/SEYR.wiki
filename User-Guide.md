@@ -18,11 +18,37 @@ There are 3 possible states for the viewer:
 
 ## Composing a Project
 
+Lower the `Scaling %` until feature definition begins to diminish.
+
+The composer uses the host program's value of pixels per micron to convert.
+
 [[https://github.com/bradmartin333/SEYR/blob/main/Docs/Composer/A.PNG]]
+
+Left-click the `Feature Grid` panel to place a node on the grid.
+
+Either adjust the `Angle` (degrees) or use the `Deskew` option in the `Tools` menu.
+
+Adjust the other grid parameters to align the grid with the desired tiles within the image. Some applications will only use one tile.
 
 [[https://github.com/bradmartin333/SEYR/blob/main/Docs/Composer/B.PNG]]
 
+Add a feature in the lower right panel and double click the new feature to edit its information.
+
+Feature names should not contain spaces or special characters. If a feature is redundant, use a number at the end (Red1, Red2, Red3).
+
+Toggle on `Save Image` to save a greyscale image of that feature to the report. The more images saved, the longer it takes to process a frame and the larger the report file sizes gets.
+
+`Flip Score` will make low scoring features lie on the "Green" end of the scale and high scoring features lie on the "Red" end of the scale.
+
+Adjust the `Threshold` slider to enhance the most reliable edges of the feature.
+
+The `Null Filter %` is an advanced parameter that governs how many white or black pixels must be present to classify the feature as null.
+
+Null features can be treated as passing or failing based on the `Null Detection Type`. Note that this parameter cannot be adjusted afterwards and all null detected data-points are static, while scored data-points can be adjusted in the parser.
+
 [[https://github.com/bradmartin333/SEYR/blob/main/Docs/Composer/C.PNG]]
+
+Make sure to click `Save All` in the top left corner as often as possible as there is no undo button.
 
 ## Stamp Inspection
 
