@@ -52,11 +52,21 @@ Make sure to click `Save All` in the top left corner as often as possible as the
 
 ## Stamp Inspection
 
+This feature is not fully developed and can be tailored to customer needs.
+
+Set the `Scaling` and `Threshold` as done in the `Composer`.
+
 [[https://github.com/bradmartin333/SEYR/blob/main/Docs/Stamp/A.PNG]]
+
+Draw Stamp Posts with the left mouse button and draw Masks with the right mouse button.
 
 [[https://github.com/bradmartin333/SEYR/blob/main/Docs/Stamp/B.PNG]]
 
+Green boxes indicate Stamp Posts, red pixels indicate debris and white pixels are masked.
+
 [[https://github.com/bradmartin333/SEYR/blob/main/Docs/Stamp/C.PNG]]
+
+The data from a Stamp Inspection SEYR run is saved to a special report in the selected SEYR directory and it can be parsed with a matching Advanced Tool in XferSuite.
 
 ## Other Resources
 [Grid Maker](https://github.com/bradmartin333/GridMaker)
