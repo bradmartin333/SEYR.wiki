@@ -16,6 +16,8 @@ There are 3 possible states for the viewer:
 
 [[https://github.com/bradmartin333/SEYR/blob/main/Docs/SEYRstates.png]]
 
+There is an additional Idle state for if features are created and none of them are saving images.
+
 ## Composing a Project
 
 Lower the `Scaling %` until feature definition begins to diminish.
