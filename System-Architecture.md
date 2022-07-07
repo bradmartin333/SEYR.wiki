@@ -1,1 +1,1 @@
-![seyr drawio](https://user-images.githubusercontent.com/19335151/177621683-478e9aa2-a629-4426-82b8-0dac25347704.png)
+![seyr](https://user-images.githubusercontent.com/19335151/177775381-cb68d8e6-7a77-418a-8c11-e3358f2a6363.png)
